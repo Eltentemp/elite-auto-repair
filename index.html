@@ -14,7 +14,7 @@
   --ink:#121314;--ink-2:#1b1d1f;--ink-3:#26292c;
   --paper:#f3f1ec;--paper-2:#e7e4dd;--line:#d6d2c9;
   --red:#d3261e;--red-d:#a81b14;
-  --mute:#6a6d70;--mute-d:#a3a7ab;
+  --mute:#55585b;--mute-d:#a3a7ab;
   --wrap:1200px;--gut:max(5vw,20px);
   --head:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
   --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -35,6 +35,7 @@ section{padding-block:clamp(72px,10vw,128px)}
 .lead{font-size:clamp(18px,1.6vw,21px);max-width:38em;color:#3a3d40}
 .dark{background:var(--ink);color:var(--paper)}
 .dark .lead{color:var(--mute-d)}
+.dark .kicker,.cards h3 span{color:#f0564b}
 .skip{position:absolute;left:-999px;top:8px;background:var(--red);color:#fff;padding:10px 16px;z-index:99}
 .skip:focus{left:8px}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
@@ -192,8 +193,8 @@ footer .bigname{font-family:var(--head);font-weight:700;font-size:clamp(56px,11v
 footer .bigname span{color:var(--red)}
 footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--ink-3);padding-top:28px;font-size:15px}
 footer .cols b{display:block;color:#fff;font-weight:600;margin-bottom:6px}
-footer .credit{font-size:12.5px;color:#7c8084;border-top:1px solid var(--ink-3);padding-top:20px;line-height:1.5}
-footer .credit a{color:#9a9ea2}
+footer .credit{font-size:12.5px;color:#9a9ea2;border-top:1px solid var(--ink-3);padding-top:20px;line-height:1.5}
+footer .credit a{color:#c3c6c9}
 
 @media (max-width:960px){
   .links{display:none}
